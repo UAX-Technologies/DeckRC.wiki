@@ -1,6 +1,6 @@
 # Wiki Under Construction
 
-## Install Instructions
+# Install Instructions
 - Open the Desktop Mode
    - Press “steam” button on left side
    - Got to power menu
