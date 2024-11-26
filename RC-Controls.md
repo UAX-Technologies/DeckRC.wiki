@@ -17,5 +17,5 @@ The pre-installed Steam program is capable of fully managing the controls of the
 The easiest way to change your controls for use with QGC is to alter the "Desktop Profile". This is the profile used when a game or other Steam managed program is not launched.
 
 ## SC-Controller
-A program called [SC-Controller](https://github.com/kozec/sc-controller) (Based on [Standalone Steam Controller Driver](https://github.com/ynsta/steamcontroller)) can be used as a user-mode driver.
+A program called [SC-Controller](https://github.com/kozec/sc-controller) (Based on [Standalone Steam Controller Driver](https://github.com/ynsta/steamcontroller)) can be used as a user-mode driver. This program can be automatically installed by the setup script for DeckRC.
 
